@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../../../../application"
+		},
+		{
+			"name": "SmartParkingPFE",
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "SmartParkingPFE"
+	}
+}
